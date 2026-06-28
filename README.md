@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Jagan 👋
 
-<!--
-**JaganDev07/JaganDev07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+UI/UX & Frontend Developer passionate about building intuitive digital experiences.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm currently working on
+
+**Momentum** — a Competitive Accountability Platform that keeps you consistent through
+social pressure, streaks, and real-time progress tracking with your peers.
+
+---
+
+## Tools & Tech I use
+
+**Frontend:** React.js · Next.js · TypeScript · HTML/CSS  
+**Backend:** Django · REST APIs · PostgreSQL · MongoDB  
+**Design:** Figma · Wireframing · Design Systems · Mobile-first UI
+
+---
